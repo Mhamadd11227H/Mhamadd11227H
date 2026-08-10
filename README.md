@@ -16,10 +16,11 @@
 
 ### 📊 GitHub Stats:
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mhamadd11227H&show_icons=true&theme=tokyonight" alt="Stats" />
+  <img src="https://github-readme-stats-eight-now.vercel.app/api?username=Mhamadd11227H&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mhamadd11227H&layout=compact&theme=tokyonight" alt="Languages" />
+  <img src="https://github-readme-stats-eight-now.vercel.app/api/top-langs/?username=Mhamadd11227H&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
 </p>
 
